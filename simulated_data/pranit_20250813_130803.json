@@ -1,0 +1,18 @@
+{
+    "name": "Pranit",
+    "email": "Pranit@example.com",
+    "phone": "1234567890",
+    "experience": "5",
+    "position": "Software Engineer",
+    "location": "NY",
+    "tech_stack": "AWS",
+    "technical_answers": [
+        "AWS",
+        "okay",
+        "okay",
+        "okay",
+        "okay"
+    ],
+    "timestamp": "2025-08-13 13:08:03.092867",
+    "session_id": "-5115146963037264728"
+}

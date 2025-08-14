@@ -1,0 +1,33 @@
+{
+    "name": "Pranit",
+    "email": "pranit@example.com",
+    "phone": "1234567891",
+    "experience": "3",
+    "position": "Software Engineer",
+    "location": "NY",
+    "tech_stack": "Python",
+    "tech_categories": {
+        "programming_languages": [
+            "python"
+        ],
+        "frameworks": [],
+        "databases": [],
+        "tools": []
+    },
+    "technical_answers": [
+        "which question",
+        "what can i do",
+        "List comprehension in Python is a concise way to create lists. It's a syntactic construct that lets you build a new list by applying an expression to each item in an existing iterable (like a list, tuple, or string). The resulting list is generated in a single line of code, making it more readable and efficient than a traditional for loop.",
+        "The dict (dictionary) type in Python is a fundamental data structure used to store collections of data in a key-value format. It's designed for fast lookups and efficient data retrieval. Each element in a dictionary consists of a unique key and its associated value. The key is used to access the value, much like a real-world dictionary uses a word to find its definition.",
+        "Decorators in Python are a design pattern that allows you to modify the behavior of a function or class without permanently changing its source code. Essentially, a decorator is a function that takes another function as an argument, adds some functionality, and returns the modified function. They are a powerful way to add features like logging, timing, and access control to existing functions.",
+        "A tuple in Python is a data structure used to store an ordered, immutable collection of items. Like lists, tuples can hold a variety of data types, but once a tuple is created, you cannot change its contents. Tuples are defined using parentheses () and items are separated by commas.",
+        "Inheritance is a core principle of object-oriented programming that allows a new class to inherit the properties and methods of an existing class. The new class is called the child class (or subclass), and the existing one is the parent class (or superclass). This concept promotes code reuse and helps create a logical hierarchy of related objects.",
+        "The is and is not keywords in Python are used to test for object identity. They check if two variables point to the exact same object in memory, not just if they have the same value.",
+        "import math # Import the math module to use pi\n\ndef calculate_circle_area(radius):\n    \"\"\"\n    Calculates the area of a circle given its radius.\n    \"\"\"\n    if radius <= 0:\n        return \"Radius must be a positive number.\"\n    \n    area = math.pi * (radius ** 2)\n    return area\n\n# Call the function and store the result in a variable\ncircle1_area = calculate_circle_area(5)\nprint(f\"The area of a circle with radius 5 is: {circle1_area}\")\n\ncircle2_area = calculate_circle_area(10)\nprint(f\"The area of a circle with radius 10 is: {circle2_area}\")",
+        "A list in Python is a versatile and widely used data structure that stores an ordered collection of items. It's a mutable sequence, meaning you can add, remove, or change elements after the list has been created. Lists can hold a variety of data types, including integers, strings, objects, and even other lists.",
+        "is that it",
+        "and"
+    ],
+    "timestamp": "2025-08-13 00:41:42.464062",
+    "session_id": "-7757868587877046011"
+}

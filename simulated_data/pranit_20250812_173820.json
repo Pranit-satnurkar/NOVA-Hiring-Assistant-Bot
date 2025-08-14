@@ -1,0 +1,22 @@
+{
+    "name": "Pranit",
+    "email": "pranit204@gmail.com",
+    "phone": "+918793557372",
+    "experience": "1",
+    "position": "Data Analyst",
+    "location": "Remote",
+    "tech_stack": "python, Git, SQL",
+    "tech_categories": {
+        "programming_languages": [
+            "python"
+        ],
+        "frameworks": [],
+        "databases": [],
+        "tools": [
+            "git",
+            "sql"
+        ]
+    },
+    "timestamp": "2025-08-12 17:38:20.396436",
+    "session_id": "-6709694052333623853"
+}

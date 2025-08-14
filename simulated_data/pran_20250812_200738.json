@@ -1,0 +1,20 @@
+{
+    "name": "Pran",
+    "email": "Pranit204@gmail.com",
+    "phone": "8793557372",
+    "experience": "3",
+    "position": "Software Engineer",
+    "location": "Remote",
+    "tech_stack": "Pythong, AWS",
+    "tech_categories": {
+        "programming_languages": [],
+        "frameworks": [],
+        "databases": [],
+        "tools": [
+            "pythong",
+            "aws"
+        ]
+    },
+    "timestamp": "2025-08-12 20:07:38.166462",
+    "session_id": "-256536346804615089"
+}

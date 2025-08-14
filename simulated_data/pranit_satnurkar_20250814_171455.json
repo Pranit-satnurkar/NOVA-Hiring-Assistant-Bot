@@ -1,0 +1,17 @@
+{
+    "name": "Pranit Satnurkar",
+    "email": "Pranit@example.com",
+    "phone": "1234567890",
+    "experience": "5",
+    "position": "Software Engineer",
+    "location": "Software Engineer",
+    "tech_stack": "AWS",
+    "technical_answers": {
+        "Describe a scenario where you utilized AWS Lambda to effectively solve a specific problem. What factors did you consider when designing the serverless architecture, and how did you ensure optimal performance and scalability?": "perfect",
+        "How do you optimize the performance of an AWS Elastic Compute Cloud (EC2) instance? Discuss specific strategies and tools you would use to enhance CPU utilization, network performance, and memory management.": "perfect",
+        "AWS Aurora is a popular database service. Discuss its architectural design and how it differs from traditional MySQL or PostgreSQL databases. Highlight the benefits of using Aurora in terms of scalability and fault tolerance.": "i don't know",
+        "Provide an example of when you used AWS Elastic Beanstalk to deploy a web application. Explain the steps you took to configure the environment, ensure fault tolerance, and monitor performance metrics.": "i don't know"
+    },
+    "timestamp": "2025-08-14 17:14:55.405486",
+    "session_id": "2079586534285179902"
+}

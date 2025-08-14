@@ -1,0 +1,20 @@
+{
+    "name": "Pranit Satnurkar",
+    "email": "pranit@example.com",
+    "phone": "1234567890",
+    "experience": "5",
+    "position": "Software Engineer",
+    "location": "Software Engineer",
+    "tech_stack": "AWS",
+    "technical_answers": {
+        "Describe a scenario where you utilized AWS Step Functions to design a complex workflow in a serverless environment. What specific problems or challenges did you encounter, and how did you address them?": "i don;t know",
+        "Can you explain the concept of Amazon S3 Storage Classes, such as Standard, Intelligent-Tiering, and Glacier? Provide a use case for each where it offers the most cost-efficient storage solution.": "i don;t know",
+        "Describe a scenario where you utilized AWS Lambda and Amazon API Gateway to design a serverless API. Discuss the scalability and fault tolerance strategies you implemented. How did you ensure optimal performance and security?": "i don;t know",
+        "Can you explain the differences between Amazon RDS, Amazon ElastiCache, and Amazon DynamoDB in terms of their use cases, scalability, and performance profiles? Provide examples of when you would choose each for a specific application requirement.": "i don;t know",
+        "Design a secure and scalable architecture on AWS for a hypothetical e-commerce application that requires database integration, user authentication, and dynamic routing. Mention the tools and services you would utilize and explain how they collaborate to meet the application's needs.": "i don't know",
+        "Describe a situation where you used AWS CloudFormation for automating infrastructure deployments. Discuss the advantages and limitations you experienced compared to other deployment strategies like manual provisioning or Terraform.": "i don't know",
+        "Can you explain the concept of a \"Virtual Private Cloud\" (VPC) on AWS and its networking features? How do you ensure secure communication between different components within the VPC": "i don;t know"
+    },
+    "timestamp": "2025-08-14 16:14:29.304064",
+    "session_id": "-204131295447365424"
+}

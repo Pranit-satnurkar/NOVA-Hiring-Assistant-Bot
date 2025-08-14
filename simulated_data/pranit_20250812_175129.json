@@ -1,0 +1,19 @@
+{
+    "name": "Pranit",
+    "email": "Pranit204@gmail.com",
+    "phone": "8793557372",
+    "experience": "1",
+    "position": "Software Engineer",
+    "location": "Remote",
+    "tech_stack": "Python",
+    "tech_categories": {
+        "programming_languages": [
+            "python"
+        ],
+        "frameworks": [],
+        "databases": [],
+        "tools": []
+    },
+    "timestamp": "2025-08-12 17:51:29.801642",
+    "session_id": "-386569090001863035"
+}

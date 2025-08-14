@@ -1,0 +1,19 @@
+{
+    "name": "Pranit example",
+    "email": "pranit@example.com",
+    "phone": "1234567890",
+    "experience": "5",
+    "position": "Software Engineer",
+    "location": "in NY",
+    "tech_stack": "AWS",
+    "technical_answers": {
+        "As an AI language model, I'll provide a list of technical questions for a candidate proficient in AWS. These questions cover a range of topics and difficulty levels.": "please go ahead",
+        "Can you explain the concept of a Virtual Private Cloud (VPC) in AWS? Discuss its key components and how it helps secure network infrastructure in the cloud.": "maybe",
+        "Describe the purpose of Amazon Elastic Compute Cloud (EC2) and differentiate between different instance types. Provide a scenario when you would choose a memory-optimized instance over a compute-optimized instance.": "OKAY",
+        "Amazon Simple Storage Service (S3) is a fundamental service in AWS. Discuss its key features, different storage classes, and how it ensures data durability. Provide an example use case for S3 apart from static website hosting.": "OKAY",
+        "Explain the difference between Amazon RDS and Amazon DynamoDB. When would you choose one over the other for a database-centric project, considering factors like scalability, performance, and cost?": "OKAY",
+        "AWS Lambda is a serverless computing platform. What is it? Describe its core architecture and how it differs from traditional server deployment. Provide an example use case for AWS Lambda. \n\nThese questions provide a comprehensive understanding of the candidate's knowledge in AWS fundamentals, networking, storage, databases, and serverless computing. \n\nLet me know if you would like me to generate additional questions or provide further clarification on any of these topics.  feel free to request more details or additional technical": "OKAY"
+    },
+    "timestamp": "2025-08-13 17:09:04.106457",
+    "session_id": "6085539904007709622"
+}
