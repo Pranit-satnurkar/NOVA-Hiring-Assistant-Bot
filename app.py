@@ -7,7 +7,7 @@ import cohere
 
 # --- API Key Setup ---
 # For testing, you can place your key here. For sharing, use environment variables.
-API_KEY = "7fVleXnOmqzXuvoKoM4jH6dMCm5Wh8RbC5Y2dA51"
+API_KEY = "Add your API Key "
 co = cohere.Client(API_KEY)
 
 # --- Bot Persona ---
